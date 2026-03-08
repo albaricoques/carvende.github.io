@@ -19,7 +19,106 @@
     </header>
 
     <main>
-        
+        <form>
+            <label><h3>Marca y Modelo</h3></label>
+            <select name="marca">
+                <option value="" selected disabled>Buscar marca</option>
+                <option value="ford">Ford</option>
+                <option value="kia">Kia</option>
+                <option value="mazda">Mazda</option>
+                <option value="nissan">Nissan</option>
+                <option value="subaru">Subaru</option>
+                <option value="suzuki">Suzuki</option>
+            </select>
+            <br>
+            <br>
+            <input type="text" placeholder="Modelo">
+            <br>
+            <label><h3>Año</h3></label>
+            <select name="desde">
+                <option value="" selected disabled>Desde</option>
+                <option value="1">2020</option>
+                <option value="2">2021</option>
+                <option value="3">2022</option>
+                <option value="4">2023</option>
+            </select>
+            <select name="hasta">
+                <option value="" selected disabled>Hasta</option>
+                <option value="1">2021</option>
+                <option value="2">2022</option>
+                <option value="3">2023</option>
+            </select>
+            <br>
+            <label><h3>Kilometraje</h3></label>
+            <select name="desde">
+                <option value="" selected disabled>Desde</option>
+                <option value="1">60.000 km</option>
+                <option value="2">70.000 km</option>
+                <option value="3">80.000 km</option>
+                <option value="4">90.000 km</option>
+            </select>
+            <select name="hasta">
+                <option value="" selected disabled>Hasta</option>
+                <option value="1">70.000 km</option>
+                <option value="2">80.000</option>
+                <option value="3">90.000 km</option>
+                <option value="4">100.000 km</option>
+            </select>
+            <br>
+            <label><h3>Precio</h3></label>
+            <select name="desde">
+                <option value="" selected disabled>Desde</option>
+                <option value="1">$9.000</option>
+                <option value="2">$10.000</option>
+                <option value="3">$11.000</option>
+                <option value="4">$12.000</option>
+            </select>
+            <select name="hasta">
+                <option value="" selected disabled>Hasta</option>
+                <option value="1">$10.000</option>
+                <option value="2">$11.000</option>
+                <option value="3">$12.000</option>
+                <option value="4">$13.000</option>
+            </select>
+            <br>
+            <label><h3>Transmisión</h3></label>
+            <input type="checkbox" name="automatica">
+            <label for="Transmisión">Automática</label>
+            <br>
+            <input type="checkbox" name="mecanica">
+            <label for="mecanica">Mecánica</label>
+            <br>
+            <label><h3>Combustible</h3></label>
+            <input type="checkbox" name="gasolina">
+            <label for="gasolina">Gasolina</label>
+            <br>
+            <input type="checkbox" name="gas">
+            <label for="gas">Gas</label>
+            <br>
+            <input type="checkbox" name="gasolina">
+            <label for="gasolina">Gasolina</label>
+            <br>
+        </form>
+        <section>
+            <picture>
+                <a href="detalles_mazda.html"><img src="imagenes/seminuevo1.avif" alt="" height="200" width="250"></a>
+                <h3>Mazda Mazda 6</h3>
+                <p>2023|15.000 km|Automática|Gasolina</p>
+                <p><strong>$24.000</strong></p>
+            </picture>
+            <picture>
+                <img src="imagenes/seminuevo2.avif" alt="" height="200" width="250">
+                <h3>Mazda Mazda 2</h3>
+                <p>2014|62.989 km|Mecánica|Gas</p>
+                <p><strong>$9.000</strong></p>
+            </picture>
+            <picture>
+                <img src="imagenes/seminuevo3.avif" alt="" height="200" width="250">
+                <h3>Mazda Mazda 6</h3>
+                <p>2021|37.000 km|Automática|Gasolina</p>
+                <p><strong>$19.000</strong></p>
+            </picture>
+        </section>
     </main>
 
     <footer>
