@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seminuevos</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/seminuevos.css">
 </head>
 <body>
     <header>
@@ -21,7 +22,8 @@
     </header>
 
     <main>
-        <form>
+        <div class="seminuevos-card">
+            <form class="filtro">
             <label><h3>Marca y Modelo</h3></label>
             <select name="marca">
                 <option value="" selected disabled>Buscar marca</option>
@@ -84,7 +86,7 @@
             </select>
             <br>
             <label><h3>Transmisión</h3></label>
-            <input type="checkbox" name="automatica">
+            <input type="checkbox" name="automatica" >
             <label for="Transmisión">Automática</label>
             <br>
             <input type="checkbox" name="mecanica">
@@ -100,27 +102,29 @@
             <input type="checkbox" name="GLP">
             <label for="gasolina">GLP</label>
             <br>
-        </form>
-        <section>
-            <picture>
-                <a href="detalles_mazda.html"><img src="imagenes/seminuevo1.avif" alt="" height="200" width="250"></a>
-                <h3>Mazda Mazda 6</h3>
-                <p>2023|15.000 km|Automática|Gasolina</p>
-                <p><strong>$24.000</strong></p>
-            </picture>
-            <picture>
-                <img src="imagenes/seminuevo2.avif" alt="" height="200" width="250">
-                <h3>Mazda Mazda 2</h3>
-                <p>2014|62.989 km|Mecánica|Gas</p>
-                <p><strong>$9.000</strong></p>
-            </picture>
-            <picture>
-                <img src="imagenes/seminuevo3.avif" alt="" height="200" width="250">
-                <h3>Mazda Mazda 6</h3>
-                <p>2021|37.000 km|Automática|Gasolina</p>
-                <p><strong>$19.000</strong></p>
-            </picture>
-        </section>
+            </form>
+            <section class="modelos">
+                <div class="car-card">
+                    <a href="detalles_mazda.html"><img src="imagenes/seminuevo1.avif" alt="" height="200" width="250"></a>
+                    <h3>Mazda Mazda 6</h3>
+                    <p>2023|15.000 km|Automática|Gasolina</p>
+                    <p><strong>$24.000</strong></p>
+                </div>
+                <div class="car-card">
+                    <img src="imagenes/seminuevo2.avif" alt="" height="200" width="250">
+                    <h3>Mazda Mazda 2</h3>
+                    <p>2014|62.989 km|Mecánica|Gas</p>
+                    <p><strong>$9.000</strong></p>
+                </div>
+                <div class="car-card">
+                    <img src="imagenes/seminuevo3.avif" alt="" height="200" width="250">
+                    <h3>Mazda Mazda 6</h3>
+                    <p>2021|37.000 km|Automática|Gasolina</p>
+                    <p><strong>$19.000</strong></p>
+                </div>
+            </section>
+        </div>
+        
     </main>
 
     <footer>
