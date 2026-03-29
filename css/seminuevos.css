@@ -1,0 +1,82 @@
+body {
+    background-color: rgb(192, 192, 192);
+}
+
+main {
+    margin: 100px;
+}
+
+.seminuevos-card {
+    display: flex;
+    justify-content: center;
+}
+
+.filtro {
+    background-color: white;
+    padding: 25px;
+    margin-right: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.3);
+}
+
+label > h3 {
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+input {
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.modelos {
+    display: flex;
+    text-align: center;
+    gap: 25px;
+    background-color: gray;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.3);
+}
+
+.car-card {
+    max-height: 350px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+}
+
+.car-card img {
+    border-radius: 10px;
+    border: solid black 1px;
+    margin-bottom: 10px;
+}
+
+.car-card h3 {
+    margin-bottom: 10px;
+    border-bottom: solid gainsboro 2px;
+    padding-bottom: 10px;
+}
+
+.car-card p {
+    font-size: small;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+p > strong {
+    font-size: large;
+}
+
+.car-card:hover {
+    transform: scale(1.1);
+
+}
+

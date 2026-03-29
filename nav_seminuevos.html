@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminuevos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/seminuevos.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><span>CAR</span>VENDE</div>
+            
+            <ul class="nav-links">
+                <li><a href="nav_seminuevos.html">SEMINUEVOS</a></li>
+                <li><a href="nav_vende.html">VENDE TU AUTO</a></li>
+                <li><a href="nav_locales.html">LOCALES</a></li>
+                <li><a href="nav_postventa.html">POST VENTA</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="seminuevos-card">
+            <form class="filtro">
+            <label><h3>Marca y Modelo</h3></label>
+            <select name="marca">
+                <option value="" selected disabled>Buscar marca</option>
+                <option value="ford">Ford</option>
+                <option value="kia">Kia</option>
+                <option value="mazda">Mazda</option>
+                <option value="nissan">Nissan</option>
+                <option value="subaru">Subaru</option>
+                <option value="suzuki">Suzuki</option>
+            </select>
+            <br>
+            <br>
+            <input type="text" placeholder="Modelo">
+            <br>
+            <label><h3>Año</h3></label>
+            <select name="desde">
+                <option value="" selected disabled>Desde</option>
+                <option value="1">2020</option>
+                <option value="2">2021</option>
+                <option value="3">2022</option>
+                <option value="4">2023</option>
+            </select>
+            <select name="hasta">
+                <option value="" selected disabled>Hasta</option>
+                <option value="1">2021</option>
+                <option value="2">2022</option>
+                <option value="3">2023</option>
+            </select>
+            <br>
+            <label><h3>Kilometraje</h3></label>
+            <select name="desde">
+                <option value="" selected disabled>Desde</option>
+                <option value="1">60.000 km</option>
+                <option value="2">70.000 km</option>
+                <option value="3">80.000 km</option>
+                <option value="4">90.000 km</option>
+            </select>
+            <select name="hasta">
+                <option value="" selected disabled>Hasta</option>
+                <option value="1">70.000 km</option>
+                <option value="2">80.000</option>
+                <option value="3">90.000 km</option>
+                <option value="4">100.000 km</option>
+            </select>
+            <br>
+            <label><h3>Precio</h3></label>
+            <select name="desde">
+                <option value="" selected disabled>Desde</option>
+                <option value="1">$9.000</option>
+                <option value="2">$10.000</option>
+                <option value="3">$11.000</option>
+                <option value="4">$12.000</option>
+            </select>
+            <select name="hasta">
+                <option value="" selected disabled>Hasta</option>
+                <option value="1">$10.000</option>
+                <option value="2">$11.000</option>
+                <option value="3">$12.000</option>
+                <option value="4">$13.000</option>
+            </select>
+            <br>
+            <label><h3>Transmisión</h3></label>
+            <input type="checkbox" name="automatica" >
+            <label for="Transmisión">Automática</label>
+            <br>
+            <input type="checkbox" name="mecanica">
+            <label for="mecanica">Mecánica</label>
+            <br>
+            <label><h3>Combustible</h3></label>
+            <input type="checkbox" name="gasolina">
+            <label for="gasolina">Gasolina</label>
+            <br>
+            <input type="checkbox" name="gas">
+            <label for="gas">Gas</label>
+            <br>
+            <input type="checkbox" name="GLP">
+            <label for="gasolina">GLP</label>
+            <br>
+            </form>
+            <section class="modelos">
+                <div class="car-card">
+                    <a href="detalles_mazda.html"><img src="imagenes/seminuevo1.avif" alt="" height="200" width="250"></a>
+                    <h3>Mazda Mazda 6</h3>
+                    <p>2023|15.000 km|Automática|Gasolina</p>
+                    <p><strong>$24.000</strong></p>
+                </div>
+                <div class="car-card">
+                    <img src="imagenes/seminuevo2.avif" alt="" height="200" width="250">
+                    <h3>Mazda Mazda 2</h3>
+                    <p>2014|62.989 km|Mecánica|Gas</p>
+                    <p><strong>$9.000</strong></p>
+                </div>
+                <div class="car-card">
+                    <img src="imagenes/seminuevo3.avif" alt="" height="200" width="250">
+                    <h3>Mazda Mazda 6</h3>
+                    <p>2021|37.000 km|Automática|Gasolina</p>
+                    <p><strong>$19.000</strong></p>
+                </div>
+            </section>
+        </div>
+        
+    </main>
+
+    <footer>
+
+        <div class="footer-carvende">
+            <h2>CarVende</h2>
+            <ul class="footer-links">
+            <li><a href="footer_nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="footer_terminos.html">Términos y Condiciones</a></li>
+        </ul>
+        </div>
+
+        <div class="footer-contactanos">
+            <h2>Contáctanos</h2>
+            <ul class="footer-links">
+            <li><a href="footer_contactos.html">Contacto</a></li>
+            <li><a href="footer_consultas.html">Consultas</a></li>
+            <li><a href="nav_locales.html">Locales</a></li>
+        </ul>
+        </div>
+        
+        <div>
+            <div class="logo"><span>CAR</span>VENDE</div>
+                <img src="imagenes/facebook.png" alt="facebook" height="25" width="25" class="footer-sm">
+                <img src="imagenes/instagram.png" alt="instagram" height="25" width="25" class="footer-sm">
+                <img src="imagenes/tiktok.png" alt="tiktok" height="25" width="25" class="footer-sm">
+                <img src="imagenes/youtube.png" alt="youtube" height="25" width="25" class="footer-sm">
+                <img src="imagenes/linkdn.png" alt="linkdn" height="25" width="25" class="footer-sm">
+            <br>
+                <img src="imagenes/reclamaciones.b5bcda5.png" alt="libro de reclamaciones" height="150" width="250">
+            </div>
+
+        <div class="footer-dr">
+            <p>2026 CarVende - Todos los derechos reservados</p>
+        </div>
+        
+    </footer>
+</body>
+</html>

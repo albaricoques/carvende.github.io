@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Venta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><span>CAR</span>VENDE</div>
+            
+            <ul class="nav-links">
+                <li><a href="nav_seminuevos.html">SEMINUEVOS</a></li>
+                <li><a href="nav_vende.html">VENDE TU AUTO</a></li>
+                <li><a href="nav_locales.html">LOCALES</a></li>
+                <li><a href="nav_postventa.html">POST VENTA</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <form action="" method="get">
+            <label><h1>Agendar Servicio Técnico</h1></label>
+            <br>
+            <br>
+            <label>Tipo de vehículo</label>
+            <br>
+            <br>
+            <input type="radio" name="autocamion" required>
+            <label for="auto">Auto</label>
+            <input type="radio" name="autocamion" required> 
+            <label for="camion">Camión</label>
+            <br>
+            <br>
+            <label>Placa</label>
+            <br>
+            <br>
+            <input type="text" placeholder="AAA-123" required>
+            <br>
+            <br>
+            <label>Año</label>
+            <br>
+            <br>
+            <input type="number" maxlength="4" placeholder="Año" required>
+            <br>
+            <br>
+            <label>Modelo</label>
+            <br>
+            <br>
+            <input type="text" placeholder="Modelo" required>
+            <br>
+            <br>
+            <label>Versión</label>
+            <br>
+            <br>
+            <input type="text" placeholder="Versión" required>
+            <br>
+            <br>
+            <label>Servicio a realizar</label>
+            <br>
+            <br>
+            <select name="servicio" required>
+                <option value="" disabled selected>Seleccionar</option>
+                <option value="1">Primera inspección</option>
+                <option value="2">Correctivo</option>
+                <option value="3">Pintura</option>
+            </select>
+            <br>
+            <br>
+            <label>Local</label>
+            <br>
+            <br>
+            <select name="Local" required>
+                <option value="" selected disabled>Seleccionar</option>
+                <option value="opcion1">San Isidro</option>
+                <option value="opcion2">Chorrillos</option>
+                <option value="opcion3">Miraflores</option>
+            </select>
+            <br>
+            <br>
+            <label>Fecha y Hora</label>
+            <br>
+            <br>
+            <input type="date" required>
+            <input type="time" required>
+            <br>
+            <br>
+            <input type="submit">
+        </form>
+    </main>
+
+    <footer>
+
+        <div class="footer-carvende">
+            <h2>CarVende</h2>
+            <ul class="footer-links">
+            <li><a href="footer_nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="footer_terminos.html">Términos y Condiciones</a></li>
+        </ul>
+        </div>
+
+        <div class="footer-contactanos">
+            <h2>Contáctanos</h2>
+            <ul class="footer-links">
+            <li><a href="footer_contactos.html">Contacto</a></li>
+            <li><a href="footer_consultas.html">Consultas</a></li>
+            <li><a href="nav_locales.html">Locales</a></li>
+        </ul>
+        </div>
+        
+        <div>
+            <div class="logo"><span>CAR</span>VENDE</div>
+                <img src="imagenes/facebook.png" alt="facebook" height="25" width="25" class="footer-sm">
+                <img src="imagenes/instagram.png" alt="instagram" height="25" width="25" class="footer-sm">
+                <img src="imagenes/tiktok.png" alt="tiktok" height="25" width="25" class="footer-sm">
+                <img src="imagenes/youtube.png" alt="youtube" height="25" width="25" class="footer-sm">
+                <img src="imagenes/linkdn.png" alt="linkdn" height="25" width="25" class="footer-sm">
+            <br>
+                <img src="imagenes/reclamaciones.b5bcda5.png" alt="libro de reclamaciones" height="150" width="250">
+            </div>
+
+        <div class="footer-dr">
+            <p>2026 CarVende - Todos los derechos reservados</p>
+        </div>
+        
+    </footer>
+</body>
+</html>
