@@ -18,7 +18,7 @@
   font-size: 50px;
   font-weight: bold;
   margin-right: auto;
-  font-family: 'Courier New', Courier, monospace;
+  font-family: 'Courier New', Courier, monospace; 
 }
 
 .logo > span {
@@ -31,7 +31,7 @@
   list-style: none;
   align-items: center;
   margin-right: auto;
-  gap: 100px; 
+  gap: 50px; 
 }
 
 .nav-links li {
