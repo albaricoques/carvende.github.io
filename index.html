@@ -5,31 +5,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CarVende</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
 </head>
 
 <body>
     <header>
-        <nav>
-            <a href="index.html"><img src="imagenes/CAR.png" alt="logo" height="150" width="200"></a>
-            <a href="nav_seminuevos.html">SEMINUEVOS</a>
-            <a href="nav_vende.html">VENDE TU AUTO</a>
-            <a href="nav_locales.html">LOCALES</a>
-            <a href="nav_postventa.html">POST VENTA</a>
+        <nav class="navbar">
+            <div class="logo"><span>CAR</span>VENDE</div>
+            <ul class="nav-links">
+                <li><a href="nav_seminuevos.html">SEMINUEVOS</a></li>
+                <li><a href="nav_vende.html">VENDE TU AUTO</a></li>
+                <li><a href="nav_locales.html">LOCALES</a></li>
+                <li><a href="nav_postventa.html">POST VENTA</a></li>
+            </ul>
         </nav>
-        <br>
-        <br>
-        <a href="nav_seminuevos.html"><img src="imagenes/banner.png" alt="banner" height="500" width="1250"></a>
     </header>
     <main>
-        <br>
-        <marquee direction="right">
-            <h2><b>"Compra tu auto con confianza. Vehículos verificados, precios justos y atención personalizada."</b>
-            </h2>
-        </marquee>
+        <div class="banner-container">
+            <a href="nav_seminuevos.html"><img src="imagenes/banner.png" alt="banner" class="banner"></a>
+        </div>
+
+        <marquee direction="left">Compra tu auto con confianza. Vehículos verificados, precios justos y atención personalizada</marquee>
+
         <section>
             <h1>Explora Marcas</h1>
-            <br>
-            <div>
+            <div class="marcas-div">
                 <a href="marcas_ford.html" target="_blank"><img src="imagenes/ford_logo.png" alt="ford_logo" height="50" width="75"></a>
                 <a href="https://www.tailoy.com.pe/" target="_blank"><img src="imagenes/kia_logo.png" alt= "kia_logo" height="50" width="75"></a>
                 <a href="https://www.tailoy.com.pe/" target="_blank"><img src="imagenes/mazda_logo.png" alt= "mazda_logo" height="50" width="75"></a>
@@ -40,74 +41,64 @@
         </section>
         <section>
             <h1>¿Por qué comprar en CarVende?</h1>
-            <table>
-                <tr>
-                    <td>
-                        <img src="imagenes/alp-home-seminuevos-card-1_v1.avif" alt="" height="200" width="200">
-                        <p><em>+100 autos en stock</em><br>Elige el vehículo seminuevo<br>perfecto para tí.</p>
-                    </td>
-                    <td>
-                        <img src="imagenes/alp-home-seminuevos-card-2_v1.avif" alt="" height="200" width="200">
-                        <p><em>Beneficios en financiamiento</em><br>*Previa evaluación crediticia.</p>
-                    </td>
-                    <td>
-                        <img src="imagenes/alp-home-seminuevos-card-3_v1.avif" alt="" height="200" width="200">
-                        <p><em>Aceptamos tu auto en<br>parte de pago</em><br>*Previa evaluación técnica.</p>
-                    </td>
-                    <td>
-                        <img src="imagenes/alp-home-seminuevos-card-4_v1.avif" alt="" height="200" width="200">
-                        <p><em>Autos revisados por expertos</em><br>Cada auto de nuestro stock es<br>revisado por
-                            ténicos especialistas.</p>
-                    </td>
-                </tr>
-            </table>
+            <div class="porque-comprar">
+                <div class="card">
+                    <img src="imagenes/alp-home-seminuevos-card-1_v1.avif" alt="" height="400" width="400">
+                    <p><em>+100 autos en stock</em><br>Elige el vehículo seminuevo<br>perfecto para tí.</p>
+                </div>
+                <div class="card">
+                    <img src="imagenes/alp-home-seminuevos-card-2_v1.avif" alt="" height="400" width="400">
+                    <p><em>Beneficios en financiamiento</em><br>*Previa evaluación crediticia.</p>
+                </div>
+                <div class="card">
+                    <img src="imagenes/alp-home-seminuevos-card-3_v1.avif" alt="" height="400" width="400">
+                    <p><em>Aceptamos tu auto en<br>parte de pago</em><br>*Previa evaluación técnica.</p>
+                </div>
+                <div class="card">
+                    <img src="imagenes/alp-home-seminuevos-card-4_v1.avif" alt="" height="400" width="400">
+                    <p><em>Autos revisados por expertos</em><br>Cada auto de nuestro stock es<br>revisado por
+                    ténicos especialistas.</p>
+                </div>
+            </div>
         </section>
         <aside>
             <h1>Proximamente</h1>
             <video src="imagenes/deportivo.mp4" muted loop autoplay height="400" width="550"></video>
-            <p>Los <strong>choches deportivos</strong> llegarán a CarVende a partir de abril y estrenaremos <br> una nueva sede dedicada a marcas de lujo como <em>Lamborghini</em>, <em>Ferrari</em> y <em>Porsche</em>.</p>
+            <p>Los <strong>choches deportivos</strong> llegarán a CarVende a partir de abril y estrenaremos una nueva sede dedicada a marcas de lujo como <em>Lamborghini</em>, <em>Ferrari</em> y <em>Porsche</em>.</p>
         </aside>
     </main>
     <footer>
-        <picture>
-            <img src="imagenes/CAR.png" alt="logo" height="100" width="100">
-        </picture>
-
-        <h2>CarVende</h2>
-        <ul>
+        <div class="footer-carvende">
+            <h2>CarVende</h2>
+            <ul class="footer-links">
             <li><a href="footer_nosotros.html">Sobre Nosotros</a></li>
             <li><a href="footer_terminos.html">Términos y Condiciones</a></li>
         </ul>
-        <h2>Contáctanos</h2>
-        <ul>
+        </div>
+
+        <div class="footer-contactanos">
+            <h2>Contáctanos</h2>
+            <ul class="footer-links">
             <li><a href="footer_contactos.html">Contacto</a></li>
             <li><a href="footer_consultas.html">Consultas</a></li>
             <li><a href="nav_locales.html">Locales</a></li>
         </ul>
+        </div>
+        
+        <div>
+            <div class="logo"><span>CAR</span>VENDE</div>
+                <img src="imagenes/facebook.png" alt="facebook" height="25" width="25" class="footer-sm">
+                <img src="imagenes/instagram.png" alt="instagram" height="25" width="25" class="footer-sm">
+                <img src="imagenes/tiktok.png" alt="tiktok" height="25" width="25" class="footer-sm">
+                <img src="imagenes/youtube.png" alt="youtube" height="25" width="25" class="footer-sm">
+                <img src="imagenes/linkdn.png" alt="linkdn" height="25" width="25" class="footer-sm">
+            <br>
+                <img src="imagenes/reclamaciones.b5bcda5.png" alt="libro de reclamaciones" height="150" width="250">
+            </div>
 
-        <picture>
-            <img src="imagenes/facebook.png" alt="facebook" height="25" width="25">
-        </picture>
-        <picture>
-            <img src="imagenes/instagram.png" alt="instagram" height="25" width="25">
-        </picture>
-        <picture>
-            <img src="imagenes/tiktok.png" alt="tiktok" height="25" width="25">
-        </picture>
-        <picture>
-            <img src="imagenes/youtube.png" alt="youtube" height="25" width="25">
-        </picture>
-        <picture>
-            <img src="imagenes/linkdn.png" alt="linkdn" height="25" width="25">
-        </picture>
-        <br>
-        <picture>
-            <img src="imagenes/reclamaciones.b5bcda5.png" alt="libro de reclamaciones" height="150" width="250">
-        </picture>
-        <p>2026 CarVende - Todos los derechos reservados</p>
+        <div class="footer-dr">
+            <p>2026 CarVende - Todos los derechos reservados</p>
+        </div>
     </footer>
 </body>
-
-
 </html>
-
