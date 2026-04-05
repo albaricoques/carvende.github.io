@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Post Venta</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/post-venta.css">
 </head>
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo"><span>CAR</span>VENDE</div>
+            <div class="logo"><a href="index.html"><span>CAR</span>VENDE</a></div>
             
             <ul class="nav-links">
                 <li><a href="nav_seminuevos.html">SEMINUEVOS</a></li>
@@ -37,25 +38,25 @@
             <label>Placa</label>
             <br>
             <br>
-            <input type="text" placeholder="AAA-123" required>
+            <input type="text" placeholder="AAA-123" required class="text">
             <br>
             <br>
             <label>Año</label>
             <br>
             <br>
-            <input type="number" maxlength="4" placeholder="Año" required>
+            <input type="number" maxlength="4" placeholder="Año" required class="text">
             <br>
             <br>
             <label>Modelo</label>
             <br>
             <br>
-            <input type="text" placeholder="Modelo" required>
+            <input type="text" placeholder="Modelo" required class="text">
             <br>
             <br>
             <label>Versión</label>
             <br>
             <br>
-            <input type="text" placeholder="Versión" required>
+            <input type="text" placeholder="Versión" required class="text">
             <br>
             <br>
             <label>Servicio a realizar</label>
@@ -83,11 +84,13 @@
             <label>Fecha y Hora</label>
             <br>
             <br>
-            <input type="date" required>
-            <input type="time" required>
+            <input type="date" required class="text">
             <br>
             <br>
-            <input type="submit">
+            <input type="time" required class="text">
+            <br>
+            <br>
+            <input type="submit" class="send-buttom">
         </form>
     </main>
 
