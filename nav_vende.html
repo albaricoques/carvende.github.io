@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Vende tu Auto</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/vende_tu_auto.css">
 </head>
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo"><span>CAR</span>VENDE</div>
+            <div class="logo"><a href="index.html"><span>CAR</span>VENDE</a></div>
             
             <ul class="nav-links">
                 <li><a href="nav_seminuevos.html">SEMINUEVOS</a></li>
@@ -29,7 +30,7 @@
         <label>Nombre</label>
         <br>
         <br>
-        <input type="text" name="nombre" placeholder="Ingrese su nombre" required>
+        <input type="text" name="nombre" placeholder="Ingrese su nombre" required class="text">
         <br>
         <br>
         <label>Tipo de Documento</label>
@@ -45,59 +46,59 @@
         <label>Número de Documento</label>
         <br>
         <br>
-        <input type="number" name="documento" maxlength="9" placeholder="Ej: 123456789" required>
+        <input type="number" name="documento" maxlength="9" placeholder="Ej: 123456789" required class="text">
         <br>
         <br>
         <label>Email</label>
         <br>
         <br>
-        <input type="email" name="correo" placeholder="Email" required>
+        <input type="email" name="correo" placeholder="Email" required class="text">
         <br>
         <br>
         <label">Celular</label>
         <br>
         <br>
-        <input type="number" name="celular" maxlength="9" placeholder="Celular" required>
+        <input type="number" name="celular" maxlength="9" placeholder="Celular" required class="text">
         <br>
         <br>
         <label>Marca</label>
         <br>
         <br>
-        <input type="text" placeholder="Marca" required>
+        <input type="text" placeholder="Marca" required class="text">
         <br>
         <br>
         <label>Modelo</label>
         <br>
         <br>
-        <input type="text" placeholder="Modelo" required>
+        <input type="text" placeholder="Modelo" required class="text">
         <br>
         <br>
         <label>Año</label>
         <br>
         <br>
-        <input type="number" maxlength="4" placeholder="Año" required>
+        <input type="number" maxlength="4" placeholder="Año" required class="text">
         <br>
         <br>
         <label>Kilometraje</label>
         <br>
         <br>
-        <input type="number" placeholder="000.000" required>
+        <input type="number" placeholder="000.000" required class="text">
         <br>
         <br>
         <label>Placa</label>
         <br>
         <br>
-        <input type="text" placeholder="AAA-123" required>
+        <input type="text" placeholder="AAA-123" required class="text">
         <br>
         <br>
-        <textarea placeholder="Mensaje (opcional)"></textarea>
+        <textarea placeholder="Mensaje (opcional)" class="text"></textarea>
         <br>
         <br>
         <input type="checkbox" name="terminos" required>
         <label for="terminos">He leído y acepto los <u>término y condiciones</u><br>de las políticas de privacidad vigentes</label>
         <br>
         <br>
-        <input type="submit">
+        <input type="submit" class="send-buttom">
         </form>
     </main>
 
