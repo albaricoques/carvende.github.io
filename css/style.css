@@ -99,6 +99,18 @@ footer h2 {
   color: white;
 }
 
+.logo-footer {
+  font-size: 50px;
+  font-weight: bold;
+  margin-right: auto;
+  font-family: 'Courier New', Courier, monospace; 
+}
+
+.logo-footer span {
+  font-family: 'Courier New', Courier, monospace;
+  color: red;
+}
+
 .footer-sm {
   background-color: white;
   padding: 5px;
