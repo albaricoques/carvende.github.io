@@ -4,20 +4,44 @@ body {
 
 main {
     margin: 100px;
-
-}
-
-.ford-card {
-    padding: 40px;
-    border-radius: 25px;
     display: flex;
     justify-content: center;
+
 }
 
-.ford-card > img {
+.carrusel {
+    padding: 20px;
+    border-radius: 25px;
+    display: inline-block;
+    justify-content: center;
+    background-color: ghostwhite;
+}
+
+.carrusel > img {
     border-radius: 25px;
     border: solid black 2px;
     box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.3);
+}
+
+.carrusel-nav {
+    display: flex;
+    border-radius: 10px;
+    margin-top: 15px;
+    gap: 20px;
+    justify-content: center;
+}
+
+a .nav-img {
+    vertical-align: middle;
+}
+
+.carrusel-nav img {
+    border-radius: 10px;
+    
+}
+
+.carrusel-nav img:hover {
+    border: solid 2px black;
 }
 
 .comprar-card {
@@ -27,6 +51,7 @@ main {
     background-color: white;
     border-radius: 25px;
     box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.3);
+    max-width: fit-content;
 }
 
 .comprar-card > h1 {
