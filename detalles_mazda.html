@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MAZDA CX-5 2022</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/detalles_mazda.css">
+    <link rel="stylesheet" href="css/detalles_vehiculo.css">
+  </head> 
 </head>
 <body>
     <header>
@@ -22,16 +23,39 @@
     </header>
 
     <main>
-        <div class="ford-card">
-            <img src="imagenes/seminuevo1.avif" alt="" height="400" width="600">
-            <div class="comprar-card">
+        <div class="carrusel">
+            <input type="radio" name="galeria" id="img1" checked>
+            <input type="radio" name="galeria" id="img2">
+            <input type="radio" name="galeria" id="img3">
+            <input type="radio" name="galeria" id="img4">
+            <input type="radio" name="galeria" id="img5">
+            <input type="radio" name="galeria" id="img6">
+
+            <div class="imagen-principal">
+                <img src="imagenes/seminuevo1.avif" alt="Imagen principal 1" class="main-img1">
+                <img src="imagenes/example1.jpg" alt="Imagen principal 2" class="main-img2">
+                <img src="imagenes/example2.jpg" alt="Imagen principal 2" class="main-img3">
+                <img src="imagenes/example3.jpg" alt="Imagen principal 3" class="main-img4">
+                <img src="imagenes/example4.jpg" alt="Imagen principal 4" class="main-img5">
+                <img src="imagenes/example5.jpg" alt="Imagen principal 5" class="main-img6">
+            </div>
+
+            <div class="carrusel-nav">
+                <label for="img1"><img src="imagenes/seminuevo1.avif" alt="" height="70" width="100" class="nav-img"></label>
+                <label for="img2"><img src="imagenes/example1.jpg" alt="" height="70" width="100" class="nav-img"></label>
+                <label for="img3"><img src="imagenes/example2.jpg" alt="" height="70" width="100" class="nav-img"></label>
+                <label for="img4"><img src="imagenes/example3.jpg" alt="" height="70" width="100" class="nav-img"></label>
+                <label for="img5"><img src="imagenes/example4.jpg" alt="" height="70" width="100" class="nav-img"></label>
+                <label for="img6"><img src="imagenes/example5.jpg" alt="" height="70" width="100" class="nav-img"></label>
+            </div>
+        </div>
+        <div class="comprar-card">
                 <h1>MAZDA CX-5 2022</h1>
                 <p class="detalles">2023 | 15.000 km | Automática | Gasolina</p>
                 <p class="precio"><strong>$24.000</strong></p>
                 <a href="cotizar.html">
                     <div class="comprar-buttom">COTIZAR</div>
                 </a>
-            </div>
         </div>
     </main>
 
