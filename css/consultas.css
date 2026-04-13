@@ -1,3 +1,10 @@
+body{
+    background-color: rgb(192, 192, 192);
+}
+
+main {
+    margin: 5%;
+}
 #Titulo {
     font-size: 30px;
     text-align: center;
@@ -15,7 +22,26 @@
     background-color: #57595B;
     color: white;
     font-family: Arial, sans-serif;
+    border-radius: 20px;
+    box-shadow: 0px 10px 15px -3px rgba(0,0,0,0.3);
 }
+
+#Form input{
+    margin: 5px;
+    padding: 16px;
+}
+
+.Boton{
+    background-color: red;
+    color: white;
+    border: red;
+    font-family: Arial, sans-serif;
+    width: 16%;
+    padding: 15px;
+    border-radius: 10px;
+    border: solid black 1px;
+}
+
 
 .Atencion {
     font-size: 30px;
